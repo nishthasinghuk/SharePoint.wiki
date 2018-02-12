@@ -12,7 +12,9 @@ Do you know that a [good SharePoint site](https://www.sharepointeurope.com/best-
 
 _The default theme looks like:_
 
-
+<p align="center">
+<img src="https://i.imgur.com/cY2TxkM.png">
+</p>
  
 So, do you want your SharePoint site mixed in with this negative baggage? Probably Not! Everyone want’s their site to gain respect from their end users, a little awe, instead of another pathetic Sharepoint site response. I am glad you decided to customize your site but make sure it needs to be done in plans. I mean if the customizing goes wrong, chances are there that you may end up with a confusing mess that is hard to put right. Follow our simple tips and tricks for designing your SharePoint Site so its level of performance can match its level of suitability. 
 
